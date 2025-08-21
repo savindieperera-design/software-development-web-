@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="ind.css">
+</head>
+<body>
+  <div class="card" ondblclick="toggleFav(this)">
+    
+    <h2 id="nameDisplay">Profile</h2>
+    <p id="bioDisplay">Your bio goes here...</p>
+    <form id="profileForm">
+      <div class="input-group">
+        <input type="text" id="name" placeholder="Enter Name" onfocus="showHint('Enter your full name')" onblur="resetHint()">
+        <small class="hint"></small>
+      </div>
+      <div class="input-group">
+        <input type="email" id="email" placeholder="Enter Email" onfocus="showHint('Use a valid email format')" onblur="resetHint()">
+        <small class="hint"></small>
+      </div>
+      <div class="input-group">
+        <input type="text" id="bio" placeholder="Enter Bio" onfocus="showHint('Keep it short')" onblur="resetHint()">
+        <small class="hint"></small>
+      </div>
+      <button type="submit">save</button>
+    </form>
+  </div>
+
+  <script src="ind.js"></script>
+</body>
+</html>

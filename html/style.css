@@ -1,0 +1,45 @@
+:root {
+  --main-color: #070808;
+  --font-size: 16px;
+ 
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  text-align: center;
+  padding-top: 90px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 250px;
+  margin: auto;
+  
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  border: 2px solid var(--main-color);
+}
+
+.card img {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.card h1 {
+  color: var(--main-color);
+}
+
+.card p {
+  font-size: var(--font-size);
+}
+
+button {
+  margin: 10px 5px;
+  padding: 8px 12px;
+  border: none;
+  background: var(--main-color);
+  color: white;
+  
+  cursor: pointer;
+}

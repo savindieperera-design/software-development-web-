@@ -1,0 +1,19 @@
+header{
+    height:200px;
+    background-color: darkslateblue;
+    color: white;
+    text-align: center ;
+    padding: 50px;
+    font-size: 2rem;
+}
+/*  smaller screen size adjustment */
+
+
+@media (max-height:500px) and (max-width:600px){
+ header{
+    height: 100px;
+    padding: 20px;
+    font-size: 1.2rem;
+    background-color: navy;
+     }
+}
